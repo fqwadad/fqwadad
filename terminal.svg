@@ -1,0 +1,192 @@
+<svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
+     width="1120" height="744" viewBox="0 0 1120 744" role="img" aria-labelledby="title desc">
+  <title id="title">fqwadad@github — butcher</title>
+  <desc id="desc">A pixel penguin on a green CRT. butcher, 26, Software Test Engineer. Windows 10 and VS Code. Python, TypeScript and PHP. Test automation, API testing, security testing, performance testing and AI-assisted testing.</desc>
+  <style>
+    text {
+      font-family: Consolas, "Liberation Mono", "DejaVu Sans Mono", "Courier New", monospace;
+      font-size: 26px;
+      font-weight: 600;
+      fill: #b7ff9d;
+    }
+    .key { fill: #78ec75; }
+    .bright { fill: #deffc7; }
+    .cursor { animation: cursor 1.14s steps(1,end) infinite; }
+    .eyes { transform-origin: 340px 222px; animation: wink 7.9s infinite; }
+    .sweep { animation: sweep 10s linear infinite; }
+    @keyframes cursor { 0%,100% { opacity: 1; } 58% { opacity: 0; } }
+    @keyframes wink {
+      0%, 42%, 45%, 91%, 94%, 100% { transform: scaleY(1); }
+      43.5%, 92.5% { transform: scaleY(.09); }
+    }
+    @keyframes sweep {
+      from { transform: translateY(0); }
+      to { transform: translateY(980px); }
+    }
+    @media (max-width: 560px) {
+      .avatar { transform: translate(19px,37px) scale(.71); }
+      .profile { transform: translate(-414px,-4px) scale(1.36); }
+      .colors { transform: translate(-387px,-4px) scale(1.33); }
+      .shell { transform: translate(-12px,-281px) scale(1.34); }
+      .lines { opacity: .46; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      .cursor, .eyes, .sweep { animation: none; }
+    }
+  </style>
+  <defs>
+    <radialGradient id="rim" r=".67">
+      <stop offset=".65" stop-color="#070e08"/>
+      <stop offset=".92" stop-color="#162316"/>
+      <stop offset="1" stop-color="#273828"/>
+    </radialGradient>
+    <radialGradient id="glass" cx=".42" cy=".46" r=".75">
+      <stop stop-color="#1b421a"/>
+      <stop offset=".75" stop-color="#0c230f"/>
+      <stop offset="1" stop-color="#061106"/>
+    </radialGradient>
+    <radialGradient id="fade" r=".71">
+      <stop offset=".53" stop-color="#030a02" stop-opacity="0"/>
+      <stop offset=".86" stop-color="#020a01" stop-opacity=".11"/>
+      <stop offset="1" stop-color="#020702" stop-opacity=".74"/>
+    </radialGradient>
+    <linearGradient id="green" x2=".12" y2="1">
+      <stop stop-color="#aaff88"/>
+      <stop offset=".55" stop-color="#90ee70"/>
+      <stop offset="1" stop-color="#67d865"/>
+    </linearGradient>
+    <linearGradient id="feathers" x2=".18" y2="1">
+      <stop stop-color="#175a28"/>
+      <stop offset=".52" stop-color="#0c351a"/>
+      <stop offset="1" stop-color="#0a2916"/>
+    </linearGradient>
+    <linearGradient id="beak" x2="0" y2="1">
+      <stop stop-color="#fff891"/>
+      <stop offset=".46" stop-color="#ffde54"/>
+      <stop offset="1" stop-color="#ffb83e"/>
+    </linearGradient>
+    <linearGradient id="beam" x2="0" y2="1">
+      <stop stop-color="#8fff68" stop-opacity="0"/>
+      <stop offset=".91" stop-color="#8fff68" stop-opacity=".047"/>
+      <stop offset="1" stop-color="#8fff68" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3.35H4" stroke="#001807" stroke-width="1.3" opacity=".35"/>
+      <path d="M3.5 0V4" stroke="#001906" opacity=".12"/>
+    </pattern>
+    <pattern id="shade" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path fill="#124921" d="M0 0h3v3H0zM3 3h3v3H3z"/>
+    </pattern>
+    <pattern id="cells" width="10" height="20" patternUnits="userSpaceOnUse">
+      <path fill="none" stroke="#092c0a" stroke-width="1.4" opacity=".22" d="M0 0H10V20H0Z"/>
+    </pattern>
+    <pattern id="grain" width="128" height="128" patternUnits="userSpaceOnUse">
+      <rect width="128" height="128" filter="url(#grainFX)"/>
+    </pattern>
+    <filter id="grainFX" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
+      <feTurbulence type="fractalNoise" baseFrequency=".57" numOctaves="3" seed="9" stitchTiles="stitch"/>
+      <feColorMatrix type="saturate" values="0"/>
+    </filter>
+    <filter id="soft" x="-25%" y="-40%" width="150%" height="180%">
+      <feGaussianBlur stdDeviation="5"/>
+    </filter>
+    <filter id="halo" x="-25%" y="-40%" width="150%" height="180%">
+      <feGaussianBlur stdDeviation="16"/>
+    </filter>
+    <path id="screen" d="M51 24 Q560 5 1069 24 Q1094 25 1095 51 Q1115 372 1095 693
+      Q1094 719 1069 720 Q560 739 51 720 Q26 719 25 693 Q5 372 25 51 Q26 25 51 24Z"/>
+    <clipPath id="clip"><use xlink:href="#screen"/></clipPath>
+    <path id="field" d="M56 41 Q324 32 640 34 V655 Q325 660 34 652 Q22 331 39 58 Q40 42 56 41Z"/>
+    <clipPath id="portrait"><use xlink:href="#field"/></clipPath>
+
+    <!-- The penguin is drawn on a 60 by 60 character grid. -->
+    <g id="bird" transform="translate(40 40) scale(10)">
+      <path fill="url(#feathers)" d="M25 2H35V3H38V4H40V5H41V6H42V7H43V9H44V11H45V15H46V27H47V32H48V35H49V37H50V39H51V41H52V43H54V45H55V46H56V48H58V50H59V51H61V63H-2V52H0V51H1V50H2V48H4V46H5V45H6V43H8V41H9V39H10V37H11V35H12V32H13V27H14V15H15V11H16V9H17V7H18V6H19V5H20V4H22V3H25Z"/>
+      <path fill="#378e38" d="M25 2H35V3H25V4H22V5H20V6H19V7H18V9H17V11H16V15H15V26H14V15H15V11H16V9H17V7H18V6H19V5H20V4H22V3H25Z"/>
+      <path fill="#256933" d="M14 27H15V31H14V34H13V37H12V39H11V41H10V43H9V44H8V45H7V46H6V47H5V48H4V49H3V50H2V51H1V52H0V53H-2V52H0V51H1V50H2V48H4V46H5V45H6V43H8V41H9V39H10V37H11V35H12V32H13V27Z"/>
+      <path fill="#0a2417" d="M45 28H46V32H47V35H48V37H49V39H50V41H51V43H53V45H54V46H55V48H57V50H58V51H59V52H61V62H53V55H52V52H51V48H50V46H49V44H48V42H47V40H46V39H45V38H44V37H43V36H42V35H43V34H44V32H45Z"/>
+      <path fill="#c9faae" d="M19 35H21V36H23V37H24V38H26V39H28V40H32V39H34V38H36V37H37V36H39V35H41V36H43V37H44V38H45V39H46V40H47V41H48V43H49V45H50V47H51V50H52V53H53V59H52V60H8V59H7V53H8V50H9V47H10V45H11V43H12V41H13V40H14V39H15V38H16V37H17V36H19Z"/>
+      <path fill="#f6ffe1" d="M19 35H21V36H23V37H24V38H26V39H28V40H32V39H34V38H36V37H37V36H39V35H41V36H42V37H43V38H44V39H45V40H46V42H47V44H48V46H49V49H50V53H51V60H8V58H7V53H8V50H9V47H10V45H11V43H12V41H13V40H14V39H15V38H16V37H17V36H19Z"/>
+      <path fill="#e6a53c" d="M20 26H40V27H43V30H42V31H41V32H40V33H39V34H37V35H36V36H34V37H32V38H28V37H26V36H24V35H23V34H21V33H20V32H19V31H18V30H17V27H20Z"/>
+      <path fill="url(#beak)" d="M25 25H35V26H40V27H43V29H42V30H41V31H40V32H39V33H37V34H36V35H34V36H32V37H28V36H26V35H24V34H23V33H21V32H20V31H19V30H18V29H17V27H20V26H25Z"/>
+      <path fill="#fffbb0" d="M25 25H35V26H25V27H20V28H18V27H20V26H25Z"/>
+    </g>
+    <g id="eye-pair" transform="translate(40 40) scale(10)">
+      <path fill="#f5ffdf" d="M23 11H26V12H27V13H28V15H29V21H28V23H21V22H20V20H19V16H20V14H21V12H23Z M34 11H37V12H39V14H40V16H41V20H40V22H39V23H32V21H31V15H32V13H33V12H34Z"/>
+      <path fill="#071d10" d="M23 16H26V17H27V20H26V21H23V20H22V17H23Z M34 16H37V17H38V20H37V21H34V20H33V17H34Z"/>
+      <path fill="#d7ffad" d="M23 17h1v1h-1z M34 17h1v1h-1z"/>
+    </g>
+
+    <!-- Edit the text values below to update the profile. -->
+    <g id="bio" transform="translate(684 62)">
+      <text><tspan class="key">Name:</tspan> butcher</text>
+      <text y="33"><tspan class="key">Age:</tspan> 26</text>
+      <text y="66" transform="scale(.87 1)"><tspan class="key">Work:</tspan> Software Test Engineer</text>
+      <text y="99"><tspan class="key">OS:</tspan> Windows 10</text>
+      <text y="132"><tspan class="key">Editor:</tspan> VS Code</text>
+      <text y="165"><tspan class="key">Languages:</tspan> Python,</text>
+      <text x="158" y="198">TypeScript, PHP</text>
+      <text y="231"><tspan class="key">Skills:</tspan> Test Automation,</text>
+      <text x="115" y="264">API Testing,</text>
+      <text x="115" y="297">Security Testing,</text>
+      <text y="330" transform="translate(115 0) scale(.87 1)">Performance Testing,</text>
+      <text x="115" y="363">AI for Testing</text>
+    </g>
+    <g id="ansi" transform="translate(684 462)">
+      <path fill="#164c28" d="M0 0h40v30H0z"/>
+      <path fill="#e99736" d="M40 0h40v30H40z"/>
+      <path fill="#31d964" d="M80 0h40v30H80z"/>
+      <path fill="#f5e653" d="M120 0h40v30h-40z"/>
+      <path fill="#19b896" d="M160 0h40v30h-40z"/>
+      <path fill="#ea9480" d="M200 0h40v30h-40z"/>
+      <path fill="#46e8ac" d="M240 0h40v30h-40z"/>
+      <path fill="#9eeb83" d="M280 0h40v30h-40z"/>
+      <path fill="#58b857" d="M0 30h40v30H0z"/>
+      <path fill="#ffc554" d="M40 30h40v30H40z"/>
+      <path fill="#a5fb73" d="M80 30h40v30H80z"/>
+      <path fill="#fffb88" d="M120 30h40v30h-40z"/>
+      <path fill="#72efb4" d="M160 30h40v30h-40z"/>
+      <path fill="#ffd9ac" d="M200 30h40v30h-40z"/>
+      <path fill="#afffbd" d="M240 30h40v30h-40z"/>
+      <path fill="#ebffd3" d="M280 30h40v30h-40z"/>
+    </g>
+    <text id="prompt" x="43" y="694" textLength="247" lengthAdjust="spacingAndGlyphs">fqwadad@github<tspan class="bright">:~$</tspan></text>
+  </defs>
+
+  <rect width="1120" height="744" fill="url(#rim)"/>
+  <use xlink:href="#screen" stroke="#000600" stroke-width="25" filter="url(#soft)"/>
+  <use xlink:href="#screen" fill="url(#glass)" stroke="#030a04" stroke-width="7"/>
+  <g clip-path="url(#clip)">
+    <g class="avatar">
+      <use xlink:href="#field" fill="#88ff4b" opacity=".41" filter="url(#halo)"/>
+      <g clip-path="url(#portrait)">
+        <use xlink:href="#field" fill="url(#green)"/>
+        <use xlink:href="#field" fill="url(#shade)" opacity=".36"/>
+        <use xlink:href="#bird"/>
+        <use xlink:href="#bird" filter="url(#soft)" opacity=".29"/>
+        <g class="eyes"><use xlink:href="#eye-pair"/></g>
+        <rect width="650" height="660" fill="url(#cells)"/>
+      </g>
+    </g>
+    <g class="profile">
+      <use xlink:href="#bio" filter="url(#soft)" opacity=".68"/>
+      <use xlink:href="#bio"/>
+    </g>
+    <g class="colors">
+      <use xlink:href="#ansi" filter="url(#halo)" opacity=".87"/>
+      <use xlink:href="#ansi"/>
+    </g>
+    <g class="shell">
+      <use xlink:href="#prompt" filter="url(#soft)" opacity=".74"/>
+      <use xlink:href="#prompt"/>
+      <g class="cursor" fill="#c4ff91">
+        <rect x="302" y="671" width="15" height="28" filter="url(#soft)"/>
+        <rect x="302" y="671" width="15" height="28"/>
+      </g>
+    </g>
+    <rect class="lines" width="1120" height="744" fill="url(#scan)"/>
+    <rect class="sweep" width="1120" height="186" y="-200" fill="url(#beam)"/>
+    <rect width="1120" height="744" fill="url(#fade)"/>
+  </g>
+  <rect width="1120" height="744" fill="url(#grain)" opacity=".075"/>
+</svg>
