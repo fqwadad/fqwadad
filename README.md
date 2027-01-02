@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <a href="https://butch3r.me/">个人博客</a> &nbsp;·&nbsp;
+  <a href="https://butch3r.me/">个人博客</a>
 </p>
 
 <picture>
