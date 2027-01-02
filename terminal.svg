@@ -1,144 +1,163 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink"
-     width="1120" height="744" viewBox="0 0 1120 744" role="img" aria-labelledby="title desc">
+     width="1120" height="756" viewBox="0 0 1120 756" role="img" aria-labelledby="title desc">
   <title id="title">fqwadad@github — butcher</title>
   <desc id="desc">A pixel penguin on a green CRT. butcher, 26, Software Test Engineer. Windows 10 and VS Code. Python, TypeScript and PHP. Test automation, API testing, security testing, performance testing and AI-assisted testing.</desc>
   <style>
     text {
-      font-family: Consolas, "Liberation Mono", "DejaVu Sans Mono", "Courier New", monospace;
-      font-size: 26px;
-      font-weight: 600;
-      fill: #b7ff9d;
+      font: 21px "Lucida Console", "DejaVu Sans Mono", "Liberation Mono", monospace;
+      letter-spacing: .5px;
+      fill: #a5f672;
     }
-    .key { fill: #78ec75; }
-    .bright { fill: #deffc7; }
-    .cursor { animation: cursor 1.14s steps(1,end) infinite; }
-    .eyes { transform-origin: 340px 222px; animation: wink 7.9s infinite; }
+    .key { fill: #a4ef6c; }
+    .cursor { animation: blink 1.14s steps(1,end) infinite; }
+    .eyes { transform-origin: 332px 218px; animation: wink 7.9s infinite; }
     .sweep { animation: sweep 10s linear infinite; }
-    @keyframes cursor { 0%,100% { opacity: 1; } 58% { opacity: 0; } }
+    @keyframes blink { 0%,100% { opacity: 1; } 58% { opacity: 0; } }
     @keyframes wink {
       0%, 42%, 45%, 91%, 94%, 100% { transform: scaleY(1); }
-      43.5%, 92.5% { transform: scaleY(.09); }
+      43.5%, 92.5% { transform: scaleY(.1); }
     }
     @keyframes sweep {
       from { transform: translateY(0); }
       to { transform: translateY(980px); }
     }
     @media (max-width: 560px) {
-      .avatar { transform: translate(19px,37px) scale(.71); }
-      .profile { transform: translate(-414px,-4px) scale(1.36); }
-      .colors { transform: translate(-387px,-4px) scale(1.33); }
-      .shell { transform: translate(-12px,-281px) scale(1.34); }
-      .lines { opacity: .46; }
+      .avatar { transform: translate(22px,39px) scale(.71); }
+      .profile { transform: translate(-481px,15px) scale(1.45); }
+      .colors { transform: translate(-452px,20px) scale(1.42); }
+      .shell { transform: translate(-10px,-349px) scale(1.39); }
+      .lines { opacity: .45; }
+      .type { filter: url(#smallType); }
     }
     @media (prefers-reduced-motion: reduce) {
       .cursor, .eyes, .sweep { animation: none; }
     }
   </style>
   <defs>
-    <radialGradient id="rim" r=".67">
-      <stop offset=".65" stop-color="#070e08"/>
-      <stop offset=".92" stop-color="#162316"/>
-      <stop offset="1" stop-color="#273828"/>
+    <radialGradient id="rim" r=".7">
+      <stop offset=".58" stop-color="#060a04"/>
+      <stop offset=".94" stop-color="#192415"/>
+      <stop offset="1" stop-color="#24361f"/>
     </radialGradient>
-    <radialGradient id="glass" cx=".42" cy=".46" r=".75">
-      <stop stop-color="#1b421a"/>
-      <stop offset=".75" stop-color="#0c230f"/>
-      <stop offset="1" stop-color="#061106"/>
+    <radialGradient id="glass" cx=".42" cy=".46" r=".76">
+      <stop stop-color="#204119"/>
+      <stop offset=".79" stop-color="#11260e"/>
+      <stop offset="1" stop-color="#091106"/>
     </radialGradient>
     <radialGradient id="fade" r=".71">
-      <stop offset=".53" stop-color="#030a02" stop-opacity="0"/>
-      <stop offset=".86" stop-color="#020a01" stop-opacity=".11"/>
-      <stop offset="1" stop-color="#020702" stop-opacity=".74"/>
+      <stop offset=".5" stop-color="#061005" stop-opacity="0"/>
+      <stop offset=".86" stop-color="#061005" stop-opacity=".08"/>
+      <stop offset="1" stop-color="#010500" stop-opacity=".65"/>
     </radialGradient>
     <linearGradient id="green" x2=".12" y2="1">
-      <stop stop-color="#aaff88"/>
-      <stop offset=".55" stop-color="#90ee70"/>
-      <stop offset="1" stop-color="#67d865"/>
-    </linearGradient>
-    <linearGradient id="feathers" x2=".18" y2="1">
-      <stop stop-color="#175a28"/>
-      <stop offset=".52" stop-color="#0c351a"/>
-      <stop offset="1" stop-color="#0a2916"/>
+      <stop stop-color="#a3f088"/>
+      <stop offset=".55" stop-color="#a9ed82"/>
+      <stop offset="1" stop-color="#9de47d"/>
     </linearGradient>
     <linearGradient id="beak" x2="0" y2="1">
-      <stop stop-color="#fff891"/>
-      <stop offset=".46" stop-color="#ffde54"/>
-      <stop offset="1" stop-color="#ffb83e"/>
+      <stop stop-color="#fff8a3"/>
+      <stop offset="1" stop-color="#f0d753"/>
     </linearGradient>
     <linearGradient id="beam" x2="0" y2="1">
-      <stop stop-color="#8fff68" stop-opacity="0"/>
-      <stop offset=".91" stop-color="#8fff68" stop-opacity=".047"/>
-      <stop offset="1" stop-color="#8fff68" stop-opacity="0"/>
+      <stop stop-color="#abff74" stop-opacity="0"/>
+      <stop offset=".95" stop-color="#abff74" stop-opacity=".04"/>
+      <stop offset="1" stop-color="#abff74" stop-opacity="0"/>
     </linearGradient>
-    <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse">
-      <path d="M0 3.35H4" stroke="#001807" stroke-width="1.3" opacity=".35"/>
-      <path d="M3.5 0V4" stroke="#001906" opacity=".12"/>
+    <pattern id="scan" width="5" height="4" patternUnits="userSpaceOnUse">
+      <path d="M0 3.4H5" stroke="#021704" stroke-width="1.2" opacity=".075"/>
     </pattern>
-    <pattern id="shade" width="6" height="6" patternUnits="userSpaceOnUse">
-      <path fill="#124921" d="M0 0h3v3H0zM3 3h3v3H3z"/>
+    <pattern id="fieldDots" width="4" height="4" patternUnits="userSpaceOnUse">
+      <path fill="#386425" opacity=".48" d="M0 0h1.7v1.7H0zM2 2h1.7v1.7H2z"/>
     </pattern>
-    <pattern id="cells" width="10" height="20" patternUnits="userSpaceOnUse">
-      <path fill="none" stroke="#092c0a" stroke-width="1.4" opacity=".22" d="M0 0H10V20H0Z"/>
+    <pattern id="darkDots" width="4.4" height="4.4" patternUnits="userSpaceOnUse">
+      <rect width="4.4" height="4.4" fill="#306d26"/>
+      <rect width="2.6" height="2.55" x=".7" y=".75" fill="#91db72"/>
+    </pattern>
+    <pattern id="midDots" width="4.4" height="4.4" patternUnits="userSpaceOnUse">
+      <rect width="4.4" height="4.4" fill="#4c8f37"/>
+      <rect width="3" height="3" x=".65" y=".65" fill="#94d26c"/>
+    </pattern>
+    <pattern id="lightDots" width="4.4" height="4.4" patternUnits="userSpaceOnUse">
+      <rect width="4.4" height="4.4" fill="#ecf6d7"/>
+      <rect width="2.3" height="2.3" x="1.05" y="1.05" fill="#77a45c"/>
     </pattern>
     <pattern id="grain" width="128" height="128" patternUnits="userSpaceOnUse">
       <rect width="128" height="128" filter="url(#grainFX)"/>
     </pattern>
     <filter id="grainFX" x="0" y="0" width="100%" height="100%" color-interpolation-filters="sRGB">
-      <feTurbulence type="fractalNoise" baseFrequency=".57" numOctaves="3" seed="9" stitchTiles="stitch"/>
+      <feTurbulence type="fractalNoise" baseFrequency=".58" numOctaves="3" seed="9" stitchTiles="stitch"/>
       <feColorMatrix type="saturate" values="0"/>
     </filter>
     <filter id="soft" x="-25%" y="-40%" width="150%" height="180%">
-      <feGaussianBlur stdDeviation="5"/>
+      <feGaussianBlur stdDeviation="5.5"/>
     </filter>
-    <filter id="halo" x="-25%" y="-40%" width="150%" height="180%">
-      <feGaussianBlur stdDeviation="16"/>
+    <filter id="halo" x="-25%" y="-130%" width="150%" height="360%">
+      <feGaussianBlur stdDeviation="17"/>
     </filter>
-    <path id="screen" d="M51 24 Q560 5 1069 24 Q1094 25 1095 51 Q1115 372 1095 693
-      Q1094 719 1069 720 Q560 739 51 720 Q26 719 25 693 Q5 372 25 51 Q26 25 51 24Z"/>
+    <filter id="fieldGlow" x="-20%" y="-20%" width="140%" height="140%">
+      <feGaussianBlur stdDeviation="11"/>
+    </filter>
+    <filter id="phosphor" x="-12%" y="-70%" width="124%" height="240%" color-interpolation-filters="sRGB">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="4.2" result="bloom"/>
+      <feComponentTransfer in="bloom" result="glow">
+        <feFuncA type="linear" slope=".78"/>
+      </feComponentTransfer>
+      <feGaussianBlur in="SourceGraphic" stdDeviation=".82 .72" result="core"/>
+      <feMerge><feMergeNode in="glow"/><feMergeNode in="core"/></feMerge>
+    </filter>
+    <filter id="smallType" x="-10%" y="-40%" width="120%" height="180%">
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.6" result="inner"/>
+      <feMerge><feMergeNode in="inner"/><feMergeNode in="SourceGraphic"/></feMerge>
+    </filter>
+    <filter id="spill" x="-20%" y="-80%" width="140%" height="260%" color-interpolation-filters="sRGB">
+      <feGaussianBlur stdDeviation="6" result="light"/>
+      <feGaussianBlur in="SourceGraphic" stdDeviation="1.5" result="softEdge"/>
+      <feMerge><feMergeNode in="light"/><feMergeNode in="softEdge"/></feMerge>
+    </filter>
+    <path id="screen" d="M58 24 Q550 5 1055 24 Q1082 25 1086 57 Q1112 378 1086 699
+      Q1083 727 1055 730 Q560 752 57 730 Q30 729 27 699 Q6 378 27 57 Q29 25 58 24Z"/>
     <clipPath id="clip"><use xlink:href="#screen"/></clipPath>
-    <path id="field" d="M56 41 Q324 32 640 34 V655 Q325 660 34 652 Q22 331 39 58 Q40 42 56 41Z"/>
+    <path id="field" d="M54 34 Q326 23 637 26 Q643 363 637 698 Q330 698 41 690 Q18 362 41 52 Q42 35 54 34Z"/>
     <clipPath id="portrait"><use xlink:href="#field"/></clipPath>
-
-    <!-- The penguin is drawn on a 60 by 60 character grid. -->
-    <g id="bird" transform="translate(40 40) scale(10)">
-      <path fill="url(#feathers)" d="M25 2H35V3H38V4H40V5H41V6H42V7H43V9H44V11H45V15H46V27H47V32H48V35H49V37H50V39H51V41H52V43H54V45H55V46H56V48H58V50H59V51H61V63H-2V52H0V51H1V50H2V48H4V46H5V45H6V43H8V41H9V39H10V37H11V35H12V32H13V27H14V15H15V11H16V9H17V7H18V6H19V5H20V4H22V3H25Z"/>
-      <path fill="#378e38" d="M25 2H35V3H25V4H22V5H20V6H19V7H18V9H17V11H16V15H15V26H14V15H15V11H16V9H17V7H18V6H19V5H20V4H22V3H25Z"/>
-      <path fill="#256933" d="M14 27H15V31H14V34H13V37H12V39H11V41H10V43H9V44H8V45H7V46H6V47H5V48H4V49H3V50H2V51H1V52H0V53H-2V52H0V51H1V50H2V48H4V46H5V45H6V43H8V41H9V39H10V37H11V35H12V32H13V27Z"/>
-      <path fill="#0a2417" d="M45 28H46V32H47V35H48V37H49V39H50V41H51V43H53V45H54V46H55V48H57V50H58V51H59V52H61V62H53V55H52V52H51V48H50V46H49V44H48V42H47V40H46V39H45V38H44V37H43V36H42V35H43V34H44V32H45Z"/>
-      <path fill="#c9faae" d="M19 35H21V36H23V37H24V38H26V39H28V40H32V39H34V38H36V37H37V36H39V35H41V36H43V37H44V38H45V39H46V40H47V41H48V43H49V45H50V47H51V50H52V53H53V59H52V60H8V59H7V53H8V50H9V47H10V45H11V43H12V41H13V40H14V39H15V38H16V37H17V36H19Z"/>
-      <path fill="#f6ffe1" d="M19 35H21V36H23V37H24V38H26V39H28V40H32V39H34V38H36V37H37V36H39V35H41V36H42V37H43V38H44V39H45V40H46V42H47V44H48V46H49V49H50V53H51V60H8V58H7V53H8V50H9V47H10V45H11V43H12V41H13V40H14V39H15V38H16V37H17V36H19Z"/>
-      <path fill="#e6a53c" d="M20 26H40V27H43V30H42V31H41V32H40V33H39V34H37V35H36V36H34V37H32V38H28V37H26V36H24V35H23V34H21V33H20V32H19V31H18V30H17V27H20Z"/>
-      <path fill="url(#beak)" d="M25 25H35V26H40V27H43V29H42V30H41V31H40V32H39V33H37V34H36V35H34V36H32V37H28V36H26V35H24V34H23V33H21V32H20V31H19V30H18V29H17V27H20V26H25Z"/>
-      <path fill="#fffbb0" d="M25 25H35V26H25V27H20V28H18V27H20V26H25Z"/>
+    <!-- Each band corresponds to a row of DOS block characters. -->
+    <g id="bird">
+      <path fill="url(#darkDots)" d="M272,56L401,55 401,83 271,84ZM219,85L453,82 453,110 218,112ZM192,113L479,110 478,138 191,141ZM178,141L492,138 491,166 177,168ZM177,168L491,166 491,194 176,196ZM176,196L491,194 491,222 176,224ZM176,224L491,222 491,250 175,251ZM175,251L491,250 491,278 175,279ZM175,279L491,278 491,306 174,307ZM161,307L504,306 504,334 161,334ZM161,334H504L504,362H161ZM148,362H517L517,390H148ZM135,390L531,390 531,418 135,417ZM122,417L544,418 544,446 122,445ZM109,445L557,446 557,474 109,472ZM96,472L570,474 570,502 97,499ZM84,499L583,502 583,530 84,527ZM58,526L609,530 609,558 59,554ZM46,554L622,558 622,586 47,581ZM34,581L635,586 635,614 36,608ZM36,608L635,614 635,642 37,635ZM37,635L635,642 634,670 39,663ZM39,663L634,670 634,698 41,690Z"/>
+      <path fill="url(#midDots)" d="M259,56H272L271,84H258ZM401,55L414,54 414,82 401,83ZM206,85L219,85 218,112 205,113ZM453,82H466L466,110H453ZM179,113H192L191,141H178ZM479,110H492L492,138H478ZM165,141L178,141 177,168 164,169ZM492,138H505L505,166H491ZM163,224H176L175,251H162ZM491,222H504L504,250H491ZM148,334H161L161,362H148ZM504,334H517L517,362H504ZM135,362H148L148,390H135ZM517,362H531L531,390H517ZM121,390H135L135,417H122ZM531,390H544L544,418H531ZM108,417H122L122,445H109ZM544,418H557L557,446H544ZM96,444L109,445 109,472 96,472ZM557,446H570L570,474H557ZM83,472H96L97,499H84ZM570,474H583L583,502H570ZM71,499H84L84,527H71ZM583,502H596L596,530H583ZM45,526H58L59,554H46ZM609,530H623L622,558H609ZM33,553L46,554 47,581 34,581ZM622,558H635L635,586H622Z"/>
+      <path fill="#f4f7de" d="M214,417L254,418 254,445 214,445ZM412,418H451L452,446H412ZM188,445L293,446 294,473 188,473ZM372,446H478L478,474H373ZM162,473L504,474 504,502 163,500ZM136,500L531,502 531,530 137,527ZM124,527L544,530 544,558 125,555ZM112,555L557,558 557,586 113,582ZM113,582L557,586 557,614 114,610ZM101,609L570,614 570,642 102,637ZM102,637L570,642 570,670 104,664ZM117,665L557,670 557,698 118,692Z"/>
+      <path fill="url(#lightDots)" d="M214,417H227L227,445H214ZM438,418H451L452,446H438ZM188,445H201L201,473H188ZM465,446H478L478,474H465ZM162,473H175L176,500H163ZM294,473H307L307,501H294ZM359,474H373L373,502H360ZM478,474H504L504,502H478ZM136,500L149,500 150,528 137,527ZM307,501H333L334,529H308ZM518,502H531L531,530H518ZM137,527L150,528 151,555 138,555ZM465,530H478L478,558H465ZM531,530H544L544,558H531ZM112,555H125L126,582H113ZM505,558H518L518,586H505ZM544,558H557L557,586H544ZM113,582H126L127,610H114ZM217,584H230L231,612H218ZM518,586H544L544,614H518ZM101,609L114,610 115,637 102,637ZM401,614L414,614 414,642 401,641ZM557,614H570L570,642H557ZM115,637L128,638 130,665 117,665ZM505,642H518L518,670H505ZM544,642H557L557,670H544ZM130,665L156,666 157,693 131,693ZM246,667L259,668 260,695 247,695ZM492,670H505L505,698H492ZM531,670H557L557,698H531Z"/>
+      <path fill="url(#beak)" d="M240,306H425L425,320H240ZM201,320H465L465,334H201ZM201,334H465L465,362H201ZM227,362H438L438,390H227ZM267,390H399L399,418H267ZM306,418H359L359,446H307Z"/>
     </g>
-    <g id="eye-pair" transform="translate(40 40) scale(10)">
-      <path fill="#f5ffdf" d="M23 11H26V12H27V13H28V15H29V21H28V23H21V22H20V20H19V16H20V14H21V12H23Z M34 11H37V12H39V14H40V16H41V20H40V22H39V23H32V21H31V15H32V13H33V12H34Z"/>
-      <path fill="#071d10" d="M23 16H26V17H27V20H26V21H23V20H22V17H23Z M34 16H37V17H38V20H37V21H34V20H33V17H34Z"/>
-      <path fill="#d7ffad" d="M23 17h1v1h-1z M34 17h1v1h-1z"/>
+    <g id="eye-pair">
+      <path fill="#f7fadf" d="M256,147L295,146 295,160 256,161ZM374,146L413,145 413,159 374,160ZM243,161L308,160 308,181 242,182ZM361,160L426,159 426,180 360,181ZM229,182L321,181 320,257 228,258ZM347,181L439,180 438,257 346,257ZM241,258L320,257 320,278 241,279ZM346,257H425L425,278H346Z"/>
+      <path fill="#265d20" d="M262,195H301L301,206H261ZM367,194L406,194 406,205 367,206ZM255,206H307L307,241H254ZM360,206L412,205 412,240 360,241ZM261,241H300L300,251H261ZM366,241L406,240 406,250 366,250Z"/>
+      <path fill="#c4e49d" d="M261,206H275L274,219H261ZM367,206H380L380,218H366Z"/>
+      <path fill="url(#lightDots)" d="M243,161L256,161 255,181 242,182ZM413,159H426L426,180H413ZM228,223H241L241,251H228ZM425,222H439L438,250H425Z"/>
     </g>
+    <path id="rows" fill="none" stroke="#305011" stroke-width="2" d="M39,61Q323 53 634,54M37,89Q323 81 635,82M36,116Q323 109 635,110M34,143Q323 137 635,138M33,171Q323 165 635,166M32,198Q323 193 636,194M31,225Q323 222 636,222M30,253Q323 250 636,250M30,280Q323 278 636,278M29,307Q323 306 636,306M29,335Q323 334 636,334M29,362Q323 362 636,362M29,389Q323 390 636,390M29,417Q323 418 636,418M30,444Q323 446 636,446M30,471Q323 474 636,474M31,499Q323 503 636,502M32,526Q323 531 636,530M33,553Q323 559 635,558M34,581Q323 587 635,586M36,608Q323 615 635,614M37,635Q323 643 635,642M39,663Q323 671 634,670"/>
+    <path id="white" fill="#fbffd6" d="M214,417L254,418 254,445 214,445ZM412,418H451L452,446H412ZM188,445L293,446 294,473 188,473ZM372,446H478L478,474H373ZM162,473L504,474 504,502 163,500ZM136,500L531,502 531,530 137,527ZM124,527L544,530 544,558 125,555ZM112,555L557,558 557,586 113,582ZM113,582L557,586 557,614 114,610ZM101,609L570,614 570,642 102,637ZM102,637L570,642 570,670 104,664ZM117,665L557,670 557,698 118,692Z"/>
 
-    <!-- Edit the text values below to update the profile. -->
-    <g id="bio" transform="translate(684 62)">
+    <!-- Profile -->
+    <g id="bio" transform="translate(687 46) skewX(.5)">
       <text><tspan class="key">Name:</tspan> butcher</text>
-      <text y="33"><tspan class="key">Age:</tspan> 26</text>
-      <text y="66" transform="scale(.87 1)"><tspan class="key">Work:</tspan> Software Test Engineer</text>
-      <text y="99"><tspan class="key">OS:</tspan> Windows 10</text>
-      <text y="132"><tspan class="key">Editor:</tspan> VS Code</text>
-      <text y="165"><tspan class="key">Languages:</tspan> Python,</text>
-      <text x="158" y="198">TypeScript, PHP</text>
-      <text y="231"><tspan class="key">Skills:</tspan> Test Automation,</text>
-      <text x="115" y="264">API Testing,</text>
-      <text x="115" y="297">Security Testing,</text>
-      <text y="330" transform="translate(115 0) scale(.87 1)">Performance Testing,</text>
-      <text x="115" y="363">AI for Testing</text>
+      <text y="28"><tspan class="key">Age:</tspan> 26</text>
+      <text y="56"><tspan class="key">Work:</tspan> Software Test Engineer</text>
+      <text y="84"><tspan class="key">OS:</tspan> Windows 10</text>
+      <text y="112"><tspan class="key">Editor:</tspan> VS Code</text>
+      <text y="140"><tspan class="key">Languages:</tspan> Python,</text>
+      <text x="146" y="168">TypeScript, PHP</text>
+      <text y="196"><tspan class="key">Skills:</tspan> Test Automation,</text>
+      <text x="106" y="224">API Testing,</text>
+      <text x="106" y="252">Security Testing,</text>
+      <text x="106" y="280">Performance Testing,</text>
+      <text x="106" y="308">AI for Testing</text>
     </g>
-    <g id="ansi" transform="translate(684 462)">
-      <path fill="#164c28" d="M0 0h40v30H0z"/>
-      <path fill="#e99736" d="M40 0h40v30H40z"/>
-      <path fill="#31d964" d="M80 0h40v30H80z"/>
-      <path fill="#f5e653" d="M120 0h40v30h-40z"/>
-      <path fill="#19b896" d="M160 0h40v30h-40z"/>
-      <path fill="#ea9480" d="M200 0h40v30h-40z"/>
+    <g id="ansi" transform="translate(689 393) scale(.975 .95)">
+      <path fill="#1b4011" d="M0 0h40v30H0z"/>
+      <path fill="#e9aa32" d="M40 0h40v30H40z"/>
+      <path fill="#40f767" d="M80 0h40v30H80z"/>
+      <path fill="#f8fa66" d="M120 0h40v30h-40z"/>
+      <path fill="#11d991" d="M160 0h40v30h-40z"/>
+      <path fill="#e3aa9e" d="M200 0h40v30h-40z"/>
       <path fill="#46e8ac" d="M240 0h40v30h-40z"/>
       <path fill="#9eeb83" d="M280 0h40v30h-40z"/>
       <path fill="#58b857" d="M0 30h40v30H0z"/>
@@ -150,43 +169,42 @@
       <path fill="#afffbd" d="M240 30h40v30h-40z"/>
       <path fill="#ebffd3" d="M280 30h40v30h-40z"/>
     </g>
-    <text id="prompt" x="43" y="694" textLength="247" lengthAdjust="spacingAndGlyphs">fqwadad@github<tspan class="bright">:~$</tspan></text>
+    <text id="prompt" x="40" y="717" textLength="221" lengthAdjust="spacingAndGlyphs">fqwadad@github:~$</text>
   </defs>
-
-  <rect width="1120" height="744" fill="url(#rim)"/>
-  <use xlink:href="#screen" stroke="#000600" stroke-width="25" filter="url(#soft)"/>
-  <use xlink:href="#screen" fill="url(#glass)" stroke="#030a04" stroke-width="7"/>
+  <rect width="1120" height="756" fill="url(#rim)"/>
+  <use xlink:href="#screen" stroke="#000500" stroke-width="26" filter="url(#soft)"/>
+  <use xlink:href="#screen" fill="url(#glass)" stroke="#030804" stroke-width="6"/>
   <g clip-path="url(#clip)">
     <g class="avatar">
-      <use xlink:href="#field" fill="#88ff4b" opacity=".41" filter="url(#halo)"/>
+      <use xlink:href="#field" fill="#87ff3f" opacity=".8" filter="url(#fieldGlow)"/>
       <g clip-path="url(#portrait)">
         <use xlink:href="#field" fill="url(#green)"/>
-        <use xlink:href="#field" fill="url(#shade)" opacity=".36"/>
+        <use xlink:href="#field" fill="url(#fieldDots)"/>
         <use xlink:href="#bird"/>
-        <use xlink:href="#bird" filter="url(#soft)" opacity=".29"/>
         <g class="eyes"><use xlink:href="#eye-pair"/></g>
-        <rect width="650" height="660" fill="url(#cells)"/>
+        <use xlink:href="#bird" filter="url(#soft)" opacity=".055"/>
+        <use xlink:href="#rows" opacity=".55"/>
       </g>
+      <use xlink:href="#white" filter="url(#fieldGlow)" opacity=".19"/>
     </g>
     <g class="profile">
-      <use xlink:href="#bio" filter="url(#soft)" opacity=".68"/>
-      <use xlink:href="#bio"/>
+      <g class="type" filter="url(#phosphor)"><use xlink:href="#bio"/></g>
     </g>
     <g class="colors">
-      <use xlink:href="#ansi" filter="url(#halo)" opacity=".87"/>
-      <use xlink:href="#ansi"/>
+      <rect x="696" y="399" width="304" height="51" fill="#9eff57" filter="url(#halo)" opacity=".84"/>
+      <g filter="url(#spill)"><use xlink:href="#ansi"/></g>
+      <rect x="709" y="425" width="287" height="21" fill="#ebff99" filter="url(#halo)" opacity=".64"/>
     </g>
     <g class="shell">
-      <use xlink:href="#prompt" filter="url(#soft)" opacity=".74"/>
-      <use xlink:href="#prompt"/>
+      <g class="type" filter="url(#phosphor)"><use xlink:href="#prompt"/></g>
       <g class="cursor" fill="#c4ff91">
-        <rect x="302" y="671" width="15" height="28" filter="url(#soft)"/>
-        <rect x="302" y="671" width="15" height="28"/>
+        <rect x="268" y="696" width="13" height="26" filter="url(#soft)"/>
+        <rect x="268" y="696" width="13" height="26"/>
       </g>
     </g>
-    <rect class="lines" width="1120" height="744" fill="url(#scan)"/>
+    <rect class="lines" width="1120" height="756" fill="url(#scan)"/>
     <rect class="sweep" width="1120" height="186" y="-200" fill="url(#beam)"/>
-    <rect width="1120" height="744" fill="url(#fade)"/>
+    <rect width="1120" height="756" fill="url(#fade)"/>
   </g>
-  <rect width="1120" height="744" fill="url(#grain)" opacity=".075"/>
+  <rect width="1120" height="756" fill="url(#grain)" opacity=".09"/>
 </svg>
